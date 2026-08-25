@@ -1,0 +1,5 @@
+Kirandjiski Maksim 50 70 90 74.00 C
+Malovski Kalin 40 20 60 43.00 F
+Kanevche Stefan 70 70 50 61.00 D
+Galevski Aleks 100 100 100 100.00 A
+Dimvoski Bojan 99 99 99 99.00 A
